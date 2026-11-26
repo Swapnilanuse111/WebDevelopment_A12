@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MathObject</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: ProductSans;
+        }
+        @font-face{
+            font-family: ProductSans;
+            src: url(../../assets/fonts/ProductSansRegular.ttf);
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+        #generate_otp_button{
+            font-size: 3vw;
+            font-weight: bold;
+            border: none;
+            outline: none;
+            padding: 10px;
+            border-radius: 15px;
+            color: white;
+            background-color: blue;
+            position: absolute;
+            /* offset properties */
+            top: 30px;
+            left: 30px;
+            cursor: pointer;
+        }
+        #generate_otp_button:active{
+            transform: scale(0.9750);
+        }
+        #otp{
+            font-size: 50px;
+        }
+    </style>
+    <script src="MathObject.js" defer></script>
+</head>
+<body>
+    <button id="generate_otp_button">GenerateOTP</button>
+    <h1 id="otp"></h1>
+</body>
+</html>
