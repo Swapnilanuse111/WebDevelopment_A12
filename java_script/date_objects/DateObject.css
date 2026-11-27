@@ -1,0 +1,33 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../assets/fonts/ProductSansRegular.ttf);
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    background-color: black;
+}
+#day{
+    font-size: 7.50vw;
+}
+#date{
+    font-size: 3.50vw;
+}
+#time{
+    font-size: 5vw;
+    display: flex;
+    flex-direction: row;
+}
+#milli_seconds_tool{
+    width: 110px;
+}
