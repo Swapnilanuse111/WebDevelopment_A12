@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FollowButton</title>
+    <link rel="stylesheet" href="FollowButton.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+    <script src="FollowButton.js" defer></script>
+</head>
+<body>
+    <button id="follow_button">
+        <span class="follow_button_tools" id="follow_text_content">Follow</span>
+        <span class="follow_button_tools" id="follow_angle_down_icon_container">
+            <i class="fa-solid fa-angle-down" id="follow_angle_down_icon"></i>
+        </span>
+    </button>
+    <div id="unfollow_container">
+        <span id="drag_tool_icon"></span>
+        <span class="unfollow_tools" id="instagram_account_name">qspiders_pune_hadapsar</span>
+        <span class="unfollow_tools" id="close_friends_list">
+            <span class="close_friends_list_tools" id="add_statement">Add to Close Friends List</span>
+            <span class="close_friends_list_tools">
+                <i class="fa-solid fa-star" id="solid_star_icon"></i>
+            </span>
+        </span>
+        <span class="unfollow_tools" id="favourite_content">
+            <span class="favourites_content_tools" id="favourites_statement">Add to Favourites</span>
+            <span class="favourites_content_tools">
+                <i class="fa-regular fa-star" id="regular_star_icon"></i>
+            </span>
+        </span>
+        <span class="unfollow_tools" id="mute_content">
+            <span class="mute_content_tools">Mute</span>
+            <span class="mute_content_tools">
+                <i class="fa-solid fa-angle-right" id="mute_angle_right_icon"></i>
+            </span>
+        </span>
+        <span class="unfollow_tools" id="restrict_content">
+            <span class="restrict_content_tools">Restrict</span>
+            <span class="restrict_content_tools">
+                <i class="fa-solid fa-angle-right" id="restrict_angle_right_icon"></i>
+            </span>
+        </span>
+        <span class="unfollow_tools" id="unfollow_content">Unfollow</span>
+    </div>
+</body>
+</html>

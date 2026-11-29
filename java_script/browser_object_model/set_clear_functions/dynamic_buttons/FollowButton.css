@@ -1,0 +1,88 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../../../assets/fonts/ProductSansRegular.ttf);
+}
+body{
+    margin: 15px;
+}
+#follow_button{
+    font-size: 65px;
+    font-weight: bold;
+    padding: 20px 40px;
+    outline: none;
+    border: none;
+    color: white;
+    background-color: royalblue;
+    border-radius: 25px;
+    cursor: pointer;
+}
+#follow_angle_down_icon_container{
+    font-size: 65px;
+    position: relative;
+    /* offset properties */
+    left: 0px;
+}
+#follow_angle_down_icon{
+    display: none;
+}
+#unfollow_container{
+    font-size: 23px;
+    width: 350px;
+    height: 275px;
+    padding: 15px;
+    color: white;
+    background-color: rgb(50,50,50);
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: stretch;
+    position: relative;
+    /* offset properties */
+    top: 5px;
+    display: none;
+}
+.unfollow_tools{
+    display: flex;
+    justify-content: space-between;
+    cursor: pointer;
+}
+.unfollow_tools:hover{
+    transform: scale(1.020);
+    font-weight: bold;
+}
+#instagram_account_name{
+    font-weight: bold;
+    text-align: center !important;
+    border-bottom: 1px solid white;
+    padding-bottom: 15px;
+}
+#solid_star_icon{
+    width: 35px;
+    height: 35px;
+    border: 1px solid white;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+#regular_star_icon{
+    font-size: 30px;
+}
+#drag_tool_icon{
+    width: 30px;
+    height: 5px;
+    background-color: white;
+    border-radius: 2px;
+    position: absolute;
+    /* offset properties */
+    top: 3px;
+    left: 162.50px;
+}

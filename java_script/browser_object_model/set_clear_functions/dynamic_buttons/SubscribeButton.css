@@ -1,0 +1,44 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../../../assets/fonts/ProductSansRegular.ttf);
+}
+body{
+    height: 100vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+#subscribe_button{
+    font-size: 175px;
+    font-weight: bold;
+    outline: none;
+    outline-offset: 5px;
+    border: none;
+    color: white;
+    padding: 50px;
+    background-color: red;
+    border-radius: 150px;
+    cursor: pointer;
+    display: flex;
+}
+#subscribe_bell_icon{
+    display: none;
+}
+/* animation logics */
+@keyframes animateSubscribeBellIcon{
+    /* first keyframe */
+    from{
+        transform: rotate(5deg);
+    }
+    /* last keyframe */
+    to{
+        transform: rotate(-5deg);
+    }
+}
