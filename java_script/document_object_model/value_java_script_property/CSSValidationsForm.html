@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSSValidationsForm</title>
+    <link rel="stylesheet" href="CSSValidationsForm.css">
+    <script src="CSSValidationsForm.js" defer></script>
+</head>
+<body>
+    <h1 id="css_validations_form_heading">
+        <span class="css_validations_form_heading_tools" id="css_content">CSS</span>
+        <span class="css_validations_form_heading_tools" id="validations_content">Validations</span>
+        <span class="css_validations_form_heading_tools" id="form_content">Form</span>
+    </h1>
+    <form action="" id="css_validations_form">
+        <div id="username_inputfield_container" class="input_fields_containers">
+            <label id="username_label_content" class="input_fields_labels">Username</label>
+            <br>
+            <input type="text" name="username" id="username_inputbox" class="input_fields" minlength="5" required autofocus>
+        </div>
+        <div id="password_inputfield_container" class="input_fields_containers">
+            <label id="password_label_content" class="input_fields_labels">Password</label>
+            <br>
+            <input type="password" name="password" id="password_inputbox" class="input_fields" minlength="8" required>
+        </div>
+        <div id="age_inputfield_container" class="input_fields_containers">
+            <label id="age_label_content" class="input_fields_labels">Age</label>
+            <br>
+            <input type="number" name="age" id="age_inputbox" class="input_fields" required min="18" max="">
+        </div>
+        <div id="gender_inputfield_container" class="input_fields_containers">
+            <label id="gender_label_content" class="input_fields_labels">Gender</label>
+            <br>
+            <input type="radio" name="gender" id="male_radio_button" class="gender_radio_buttons" required> <label for="" class="radio_buttons_labels">Male</label>
+            <input type="radio" name="gender" id="female_radio_button" class="gender_radio_buttons" required> <label for="" class="radio_buttons_labels">Female</label>
+            <input type="radio" name="gender" id="trans_gender_radio_button" class="gender_radio_buttons" required> <label for="" class="radio_buttons_labels">TransGender</label>
+            <input type="radio" name="gender" id="trans_women_radio_button" class="gender_radio_buttons" required> <label for="" class="radio_buttons_labels">TransWomen</label>
+        </div>
+        <div id="terms_conditions_checkbox_container" class="input_fields_containers">
+            <input type="checkbox" name="termsConditions" id="terms_conditions_checkbox" required>
+            <span id="terms_conditions_labels">Terms and Conditions</span>
+            <br>
+            <input type="checkbox" name="declaration" id="declaration_checkbox" required>
+            <span id="declaration_labels">Declaration</span>
+        </div>
+        <input type="button" value="Print" id="validate_button" onclick="printFormData()">
+    </form>
+    <div id="form_data_container"></div>
+</body>
+</html>
