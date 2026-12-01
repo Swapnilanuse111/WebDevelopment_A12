@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnKeyDownOnKeyUpEventHandlers</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+        #super_mario_character{
+            width: 150px;
+        }
+        #super_mario_marquee{
+            transition: transform 500ms ease-in-out;
+        }
+    </style>
+    <script src="OnKeyDownOnKeyUpEventHandlers.js" defer></script>
+</head>
+<body onkeydown="makeSuperMarioCharacterJump()" onkeyup="makeSuperMarioCharacterComeBack()">
+    <marquee behavior="" direction="right" scrollamount="50" id="super_mario_marquee">
+        <img src="../../../../assets/images/SuperMarioCharacter.gif" alt="" id="super_mario_character">
+    </marquee>
+</body>
+</html>

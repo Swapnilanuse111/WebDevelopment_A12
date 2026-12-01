@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExploreButton</title>
+    <link rel="stylesheet" href="ExploreButton.css">
+    <script src="ExploreButton.js" defer></script>
+</head>
+<body>
+    <button id="explore_button" onmouseover="animateCompassContainer()" onmouseout="removeAnimationsOnCompassContainer()">
+        <div id="compass_container">
+            <div id="compass_needle" class="compass_tools"></div>
+            <div id="compass_support" class="compass_tools"></div>
+        </div>
+        <span id="explore_content">Explore</span>
+    </button>
+</body>
+</html>

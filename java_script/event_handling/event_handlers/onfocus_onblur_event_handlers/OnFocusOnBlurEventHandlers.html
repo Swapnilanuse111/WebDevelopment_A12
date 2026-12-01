@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OnFocusOnBlurEventHandlers</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: ProductSans;
+        }
+        @font-face{
+            font-family: ProductSans;
+            src: url(.././../../../assets/fonts/ProductSansRegular.ttf);
+        }
+        body{
+            height: 100vh;
+            display: flex;
+            flex-direction: row;
+            justify-content: center;
+            align-items: center;
+        }
+        #search_icon_input_field_container{
+            position: relative;
+        }
+        #search_icon_input_field{
+            font-size: 30px;
+            width: 80vw;
+            height: 70px;
+            outline: none;
+            padding: 0px 75px;
+            border: 5px solid navy;
+            border-radius: 35px;
+        }
+        #search_icon_container{
+            font-size: 40px;
+            color: gray;
+            position: absolute;
+            /* offset properties */
+            top: 10px;
+            left: 20px;
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <script src="OnFocusOnBlurEventHandlers.js" defer></script>
+</head>
+<body>
+    <div id="search_icon_input_field_container">
+        <span id="search_icon_container">
+            <i class="fa-solid fa-magnifying-glass"></i>
+        </span>
+        <input type="text" name="searchIconInput" id="search_icon_input_field" placeholder="Search 65,928 icons..." onfocus="createOutline()" onblur="removeOutline()"/>
+    </div>
+</body>
+</html>

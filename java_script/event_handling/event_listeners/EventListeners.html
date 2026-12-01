@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventListeners</title>
+    <style>
+        *{
+            padding: 0px;
+            margin: 0px;
+            box-sizing: border-box;
+            font-family: ProductSans;
+        }
+        @font-face{
+            font-family: ProductSans;
+            src: url(../../../assets/fonts/ProductSansRegular.ttf);
+        }
+        #color_buttons_container{
+            width: 450px;
+            height: 250px;
+            background-color: rgb(235,235,235);
+            border-radius: 50%;
+            padding-right: 20px;
+            position: relative;
+            /* offset properties */
+            left: -95px;
+            top: -40px;
+            display: flex;
+            flex-direction: row;
+            justify-content: flex-end;
+            align-items: center;
+            gap: 10px;
+        }
+        .color_buttons{
+            font-size: 35px;
+            font-weight: bold;
+            outline: none;
+            border: none;
+            padding: 5px;
+            color: white;
+            border-radius: 15px;
+            cursor: pointer;
+        }
+        #navy_color_button{
+            background-color: navy;
+        }
+        #gray_color_button{
+            background-color: gray;
+        }
+        #black_color_button{
+            background-color: black;
+        }
+    </style>
+    <script src="EventListeners.js" defer></script>
+</head>
+<body>
+    <div id="color_buttons_container" >
+        <button class="color_buttons" id="navy_color_button">Navy</button>
+        <button class="color_buttons" id="gray_color_button">Gray</button>
+        <button class="color_buttons" id="black_color_button">Black</button>
+    </div>
+</body>
+</html>
