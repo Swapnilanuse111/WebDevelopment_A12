@@ -1,0 +1,20 @@
+[
+    {
+        "rollNumber":101,
+        "studentName":"HetPatel",
+        "age":21,
+        "enrolledCourseName":"JavaFullStack"
+    },
+    {
+        "rollNumber":102,
+        "studentName":"Ranjith",
+        "age":22,
+        "enrolledCourseName":"JavaFullStack"
+    },
+    {
+        "rollNumber":103,
+        "studentName":"Atharvaa",
+        "age":22,
+        "enrolledCourseName":"JavaFullStack"
+    }
+]
