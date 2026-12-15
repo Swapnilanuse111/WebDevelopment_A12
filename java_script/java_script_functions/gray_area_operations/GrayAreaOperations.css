@@ -1,0 +1,39 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../../assets/fonts/ProductSansRegular.ttf);
+}
+body{
+    margin: 25px;
+}
+#square_element{
+    width: 500px;
+    height: 500px;
+    background-color: lightgray;
+    position: relative;
+}
+#triangle_element{
+    width: 250px;
+    height: 250px;
+    background-color: navy;
+    clip-path: polygon(0% 0%,100% 100%,0% 100%);
+}
+#circle_element{
+    width: 250px;
+    height: 250px;
+    background-color: purple;
+    clip-path: circle();
+    position: absolute;
+    /* offset properties */
+    bottom: 0%;
+    right: 0%;
+}
+#gray_area_value{
+    font-size: 45px;
+    margin-top: 20px;
+}
