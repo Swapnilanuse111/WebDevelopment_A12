@@ -1,0 +1,35 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    font-family: ProductSans;
+}
+@font-face{
+    font-family: ProductSans;
+    src: url(../../../assets/fonts/ProductSansRegular.ttf);
+}
+body{
+    margin: 25px;
+}
+#place_order_button{
+    font-size: 45px;
+    font-weight: bold;
+    outline: none;
+    padding: 10px;
+    border: none;
+    background-color: hsl(30deg,100%,50%);
+    border-radius: 10px;
+    cursor: pointer;
+}
+#product_status_description_heading{
+    margin-top: 20px;
+}
+#place_order_button:active{
+    color: orange;
+    background-color: black;
+}
+#product_status_description{
+    font-size: 20px;
+    display: flex;
+    flex-direction: column;
+}
