@@ -11,9 +11,9 @@ Function in JS:
 /*
 Named Function Behaviours:
 
-1. Named function without parameter and without return.
-2. Named function with parameter and without return.
-3. Named function with parameter and with return.
+1. Named function without parameter and without return value.
+2. Named function with parameter and without return value.
+3. Named function with parameter and with return value.
 */
 
 
