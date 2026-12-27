@@ -4,10 +4,10 @@
     box-sizing: border-box;
     font-family: Product Sans;
 }
-/* @font-face {
-    font-family: Product Sans;
-    src: url(../);
-} */
+@font-face {
+    font-family: "Product Sans";
+    src: url("../../assets/fonts/ProductSansRegular.ttf") format("truetype");
+}
  body{
     margin: 20px;
  }
@@ -21,14 +21,48 @@
  #right_angled_container{
     height: 250px;
     width: 250px;
-    background-color: gold; 
+    background-color: gold;
+    position: absolute;
+    /*Offset Properties*/
+    top: 0px; 
+    clip-path: polygon(0 0, 100% 100%, 0% 100%);
  }
  #circle_container{
-    height: 250px;
-    width: 250px;
+    height: 230px;
+    width: 230px;
     background-color: blueviolet;
     border-radius: 50%;
     position: absolute;
     /*Offset Properties*/
     right: 0%;
+    bottom: 0px;
+ }
+ #red_Arrow_Image{
+   width: 200px;
+   height: 100px;
+   position: absolute;
+   /*Offset Properties*/
+   right: -150px;
+   top: 30px;
+   rotate: -30deg;
+ }
+ #Title_For_Gray_Area_pixel{
+   font-size: 3rem;
+   position: relative;
+   font-family:Verdana, Geneva, Tahoma, sans-serif;
+   /*Offset Properties*/
+   right: -680px;
+   color: red;
+ }
+ #gray_area_in_pixel{
+   position: relative;
+   /*Offset Properties*/
+   bottom: -500px;
+   font-size: 3rem;
+    font-family: "Product Sans", sans-serif;
+ }
+ #gray_area_container_logic{
+   position: relative;
+   /*Offset Properties*/
+   bottom: -600px;
  }
